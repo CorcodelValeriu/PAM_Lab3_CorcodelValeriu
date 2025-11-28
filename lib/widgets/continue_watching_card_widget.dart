@@ -12,10 +12,10 @@ class ContinueWatchingCardWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return InkWell(
       onTap: () {
-        Get.toNamed('/course-display-page');
+        Get.toNamed('/course-display-page', arguments: item.id);
       },
       child: Container(
-        height: 77,
+        height: 80,
         decoration: BoxDecoration(
           color: Colors.white,
           borderRadius: BorderRadius.circular(16),
